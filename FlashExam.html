@@ -85,8 +85,8 @@ var DATA = [{"id":1,"question":"A cyber criminal sends a series of maliciously f
     d.words.forEach(function (w) { d.len += idf(Object.keys(index[w]).length); });
   });
 
-  // Число опечаток между a и началом слова b (или всем словом)
-  function typos(a, b, max) {
+  // Число опечаток между a и началом слова b (whole: всем словом b)
+  function typos(a, b, max, whole) {
     var prev = [], cur, i, j, before = null, low;
     var n = Math.min(b.length, a.length + max);
     for (j = 0; j <= n; j++) prev[j] = j;
@@ -100,7 +100,7 @@ var DATA = [{"id":1,"question":"A cyber criminal sends a series of maliciously f
       if (low > max) return 99;
       before = prev; prev = cur;
     }
-    return Math.min.apply(null, prev);
+    return whole ? (n === b.length ? prev[n] : 99) : Math.min.apply(null, prev);
   }
 
   // Все вопросы, где встречается слово запроса (точно, по началу, по части, с опечаткой)
@@ -197,24 +197,30 @@ var DATA = [{"id":1,"question":"A cyber criminal sends a series of maliciously f
   function choose(i) { active = i; showBest(); window.scrollTo(0, 0); }
 
   function run() {
-    var raw = input.value, st = $('status'), has = !!norm(raw), used = '';
+    var raw = input.value, has = !!norm(raw), used = '', text, warn = false, state;
     state = has ? search(raw) : { items: [], found: [], top: 0 };
     if (/[а-яё]/i.test(raw)) {
       var alt = search(swap(raw));
       if (alt.items.length && alt.top > state.top) { state = alt; used = swap(raw); }
     }
-    active = 0;
-    var n = state.items.length, list = $('list');
+    var n = state.items.length;
+    if (!has) text = 'Вопросов в базе: ' + DATA.length;
+    else if (!n) { text = 'Ничего не нашлось. Попробуйте другие слова из вопроса.'; warn = true; }
+    else if (state.top < 0.6) { text = 'Точного совпадения нет. Сверьте текст вопроса, прежде чем верить ответу.'; warn = true; }
+    else text = used ? 'Исправлена раскладка: ' + used : 'Подходящих вопросов: ' + n + (n === LIMIT ? ' или больше' : '');
+    show(state, text, warn);
     $('clear').hidden = !raw;
     $('intro').hidden = has;
+  }
+
+  function show(next, text, warn) {
+    state = next; active = 0;
+    var n = state.items.length, list = $('list'), st = $('status');
     $('best').hidden = !n;
     $('more').hidden = n < 2;
     list.textContent = '';
-    st.className = '';
-    if (!has) st.textContent = 'Вопросов в базе: ' + DATA.length;
-    else if (!n) { st.textContent = 'Ничего не нашлось. Попробуйте другие слова из вопроса.'; st.className = 'warn'; }
-    else if (state.top < 0.6) { st.textContent = 'Точного совпадения нет. Сверьте текст вопроса, прежде чем верить ответу.'; st.className = 'warn'; }
-    else st.textContent = used ? 'Исправлена раскладка: ' + used : 'Подходящих вопросов: ' + n + (n === LIMIT ? ' или больше' : '');
+    st.textContent = text;
+    st.className = warn ? 'warn' : '';
     state.items.forEach(function (r, i) {
       var d = DATA[r.i], b = el('button', 'item');
       b.type = 'button';
@@ -227,8 +233,8 @@ var DATA = [{"id":1,"question":"A cyber criminal sends a series of maliciously f
     window.scrollTo(0, 0);
   }
 
-  function clear() { input.value = ''; run(); input.focus(); }
-  input.addEventListener('input', run);
+  function clear() { input.value = ''; window.FlashExam.onClear(); run(); input.focus(); }
+  input.addEventListener('input', function () { window.FlashExam.onClear(); run(); });
   $('clear').onclick = clear;
   document.addEventListener('keydown', function (e) {
     var n = state.items.length;
@@ -238,7 +244,10 @@ var DATA = [{"id":1,"question":"A cyber criminal sends a series of maliciously f
       choose((active + (/Down/.test(e.key) ? 1 : n - 1)) % n);
     } else if (e.key && e.key.length === 1 && e.key !== ' ' && !e.ctrlKey && !e.metaKey && !e.altKey) input.focus();
   });
-  window.FlashExam = { search: search };
+  window.FlashExam = {
+    search: search, show: show, words: words, typos: typos, idf: idf, index: index, vocab: vocab, docs: docs,
+    onClear: function () {}
+  };
   run();
   input.focus();
 })();

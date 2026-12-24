@@ -1,0 +1,164 @@
+<script>/*TESSERACT*/</script>
+<script type="text/plain" id="ocr-core">/*CORE*/</script>
+<script type="text/plain" id="ocr-worker">/*WORKER*/</script>
+<script type="text/plain" id="ocr-lang">/*LANG*/</script>
+<script>
+(function () {
+  'use strict';
+  var FE = window.FlashExam, LIMIT = 12, fixes = Object.create(null);
+  function $(id) { return document.getElementById(id); }
+
+  // Исправляет слово со скриншота по словарю базы; слово не из базы возвращает как есть
+  function fix(t) {
+    if (FE.index[t] || t.length < 4) return t;
+    if (fixes[t]) return fixes[t];
+    var max = t.length > 7 ? 2 : 1, best = t, low = max + 1;
+    FE.vocab.forEach(function (w) {
+      if (Math.abs(w.length - t.length) > max || w.length < 4) return;
+      var k = FE.typos(t, w, max, true);
+      if (k < low) { low = k; best = w; }
+    });
+    return (fixes[t] = best);
+  }
+
+  // На скриншоте много лишнего (меню, варианты), поэтому считаем,
+  // какая часть вопроса из базы есть на скриншоте, а не наоборот.
+  function match(text) {
+    var list = FE.words(text).map(fix), have = Object.create(null), pairs = Object.create(null), out = [];
+    list.forEach(function (w, i) { have[w] = 1; if (i) pairs[list[i - 1] + ' ' + w] = 1; });
+    FE.docs.forEach(function (d, i) {
+      var w = d.text.trim().split(' '), sum = 0, got = 0, p = 0, j;
+      for (j = 0; j < w.length; j++) {
+        var v = FE.idf(Object.keys(FE.index[w[j]]).length);
+        sum += v; if (have[w[j]]) got += v;
+        if (j && pairs[w[j - 1] + ' ' + w[j]]) p++;
+      }
+      var cover = (got / sum + (w.length > 1 ? p / (w.length - 1) : got / sum)) / 2;
+      if (cover < 0.35) return;
+      var a = FE.words(DATA[i].answers.join(' ')), hit = a.filter(function (x) { return have[x]; }).length;
+      // Длинный совпавший вопрос надёжнее короткого; ответ среди вариантов тоже довод
+      out.push({ i: i, cover: cover, s: cover * sum / (sum + 4) + (a.length ? 0.08 * hit / a.length : 0) });
+    });
+    out.sort(function (a, b) { return b.s - a.s || a.i - b.i; });
+    out = out.filter(function (r) { return r.cover >= 0.75 || r.s >= out[0].s * 0.75; }).slice(0, LIMIT);
+    return { items: out, found: [], top: out.length ? out[0].cover : 0 };
+  }
+  FE.match = match;
+
+  var ready = null, job = 0, queue = Promise.resolve();
+  function engine() {
+    if (ready) return ready;
+    // Всё берётся из этого же файла: ядро, воркер и модель языка склеены в один скрипт,
+    // а запрос модели внутри воркера отвечает встроенными данными, без сети
+    var url = URL.createObjectURL(new Blob([
+      $('ocr-core').textContent, '\n;self.TesseractCore=TesseractCore;\n',
+      'self.fetch=function(){var s=atob("', $('ocr-lang').textContent, '"),d=new Uint8Array(s.length),i;',
+      'for(i=0;i<s.length;i++)d[i]=s.charCodeAt(i);return Promise.resolve(new Response(d));};\n',
+      $('ocr-worker').textContent
+    ], { type: 'application/javascript' }));
+    ready = Tesseract.createWorker('eng', 1, {
+      workerPath: url, workerBlobURL: false, corePath: 'embedded.js', langPath: 'https://embedded.invalid', cacheMethod: 'none',
+      logger: function (m) { if (m.status === 'recognizing text') $('bar').value = m.progress; },
+      errorHandler: function () {}
+    });
+    ready.catch(function () { ready = null; });
+    return ready;
+  }
+
+  // Увеличивает мелкий текст и делает тёмный скриншот светлым
+  function prepare(img) {
+    var w = img.naturalWidth, h = img.naturalHeight, k = Math.min(2, Math.sqrt(9e6 / (w * h)));
+    var c = document.createElement('canvas'), x = c.getContext('2d'), i, sum = 0, d;
+    c.width = Math.max(1, Math.round(w * k)); c.height = Math.max(1, Math.round(h * k));
+    x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height);
+    x.imageSmoothingQuality = 'high';
+    x.drawImage(img, 0, 0, c.width, c.height);
+    var px = x.getImageData(0, 0, c.width, c.height); d = px.data;
+    for (i = 0; i < d.length; i += 4) sum += d[i] = d[i + 1] = d[i + 2] = d[i] * 0.3 + d[i + 1] * 0.59 + d[i + 2] * 0.11;
+    if (sum / (d.length / 4) < 110) for (i = 0; i < d.length; i += 4) d[i] = d[i + 1] = d[i + 2] = 255 - d[i];
+    x.putImageData(px, 0, 0);
+    return c;
+  }
+
+  function load(file) {
+    return new Promise(function (ok, fail) {
+      var img = $('shot');
+      if (img.src) URL.revokeObjectURL(img.src);
+      img.onload = function () { ok(img); };
+      img.onerror = function () { fail(new Error('image')); };
+      img.src = URL.createObjectURL(file);
+      img.hidden = false;
+    });
+  }
+
+  function read(canvas, mode) {
+    return engine().then(function (w) {
+      return w.setParameters({ tessedit_pageseg_mode: mode }).then(function () { return w.recognize(canvas); });
+    }).then(function (r) { return r.data.text; });
+  }
+
+  function scan(file) {
+    var id = ++job;
+    function stale() { return id !== job; }
+    $('q').value = ''; $('clear').hidden = false; $('intro').hidden = true; $('ocr').hidden = true;
+    FE.show({ items: [], found: [] }, 'Распознаю скриншот…');
+    $('bar').value = 0; $('bar').hidden = false;
+    queue = queue.then(function () {
+      if (stale()) return;
+      return load(file).then(function (img) {
+        var canvas = prepare(img);
+        return read(canvas, '3').then(function (text) {
+          var res = match(text);
+          if (res.top >= 0.75 || stale()) return [text, res];
+          // Второй проход: разрозненный текст (сложная вёрстка, мелкие блоки)
+          return read(canvas, '11').then(function (more) {
+            var res2 = match(more);
+            return res2.top > res.top ? [more, res2] : [text, res];
+          });
+        });
+      }).then(function (r) {
+        if (stale()) return;
+        var text = r[0].trim(), res = r[1], n = res.items.length;
+        $('bar').hidden = true;
+        $('ocr').hidden = !text; $('ocr-text').textContent = text;
+        if (!text) FE.show(res, 'На скриншоте не видно текста. Попробуйте снимок крупнее.', true);
+        else if (!n) FE.show(res, 'Такого вопроса в базе не нашлось.', true);
+        else if (res.top < 0.75) FE.show(res, 'Уверенного совпадения нет. Сверьте вопрос со скриншотом.', true);
+        else FE.show(res, 'Вопрос найден по скриншоту.' + (n > 1 ? ' Есть похожие: ' + (n - 1) : ''));
+      });
+    }).catch(function (e) {
+      if (stale()) return;
+      $('bar').hidden = true;
+      var bad = e && e.message === 'image';
+      if (bad) $('shot').hidden = true;
+      FE.show({ items: [], found: [] }, bad ? 'Этот файл не открывается как картинка. Нужен PNG или JPG.' :
+        'Распознавание не запустилось. Откройте файл в свежем Chrome, Edge или Firefox. Поиск по тексту работает.', true);
+    });
+    return queue;
+  }
+  FE.scan = scan;
+  FE.onClear = function () { job++; $('bar').hidden = true; $('shot').hidden = true; $('ocr').hidden = true; };
+
+  function image(list) {
+    for (var i = 0; list && i < list.length; i++) {
+      var f = list[i].getAsFile ? list[i].getAsFile() : list[i];
+      if (f && /^image\//.test(f.type)) return f;
+    }
+  }
+  $('pick').onclick = function () { $('file').click(); };
+  $('file').onchange = function () { if (this.files[0]) scan(this.files[0]); this.value = ''; };
+  document.addEventListener('paste', function (e) {
+    var f = e.clipboardData && image(e.clipboardData.items);
+    if (f) { e.preventDefault(); scan(f); }
+  });
+  document.addEventListener('dragover', function (e) { e.preventDefault(); $('drop').className = 'over'; });
+  document.addEventListener('dragleave', function (e) { if (!e.relatedTarget) $('drop').className = ''; });
+  document.addEventListener('drop', function (e) {
+    e.preventDefault(); $('drop').className = '';
+    var f = image(e.dataTransfer.files);
+    if (f) scan(f); else FE.show({ items: [], found: [] }, 'Это не картинка. Нужен PNG или JPG.', true);
+  });
+  // Заранее поднимаем распознавание, чтобы первый скриншот не ждал загрузки
+  setTimeout(function () { engine().catch(function () {}); }, 300);
+})();
+</script>
