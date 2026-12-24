@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlashExam: поиск ответов</title>
+<style>
+:root{--bg:#f3f5f4;--card:#fff;--ink:#17211d;--dim:#5b6963;--line:#d3dad6;--ok:#0b6b45;--okbg:#e2f3ea;--mark:#ffe58a;--markink:#17211d;--warn:#8a4b00}
+@media (prefers-color-scheme:dark){:root{--bg:#121715;--card:#1b2220;--ink:#e8eeeb;--dim:#9aa9a2;--line:#34403b;--ok:#7fe0b2;--okbg:#17372a;--mark:#6b5a14;--markink:#fff;--warn:#f0b266}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:2;background:var(--bg);padding:16px 0 10px;border-bottom:1px solid var(--line)}
+.box{position:relative}
+#q{display:block;width:100%;height:56px;padding:0 56px 0 16px;font:inherit;font-size:19px;color:var(--ink);background:var(--card);border:2px solid var(--dim);border-radius:8px}
+#q:focus{outline:none;border-color:var(--ok)}
+#q::placeholder{color:var(--dim);opacity:1}
+#clear{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;border-radius:6px;background:none;color:var(--dim);font-size:26px;line-height:1;cursor:pointer}
+#clear:hover{color:var(--ink)}
+#clear:focus-visible,.item:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
+#status{min-height:21px;margin-top:8px;font-size:14px;color:var(--dim)}
+#status.warn{color:var(--warn)}
+main.wrap{padding-top:16px;padding-bottom:48px}
+#best{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.text{white-space:pre-wrap;overflow-wrap:break-word;word-wrap:break-word}
+#best .question{padding:16px 20px}
+.answer{background:var(--okbg);color:var(--ok);padding:16px 20px;font-size:21px;font-weight:600;line-height:1.4}
+.label{font-size:14px;font-weight:400;margin-bottom:4px}
+.answer ul{margin:0;padding-left:22px}
+.answer li+li{margin-top:6px}
+.meta{padding:8px 20px;font-size:13px;color:var(--dim)}
+h2{font-size:15px;font-weight:600;margin:24px 0 8px}
+.item{display:block;width:100%;text-align:left;font:inherit;font-size:15px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:8px;cursor:pointer}
+.item:hover{border-color:var(--dim)}
+.item.on{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}
+.item .a{color:var(--ok);font-weight:600;margin-top:4px}
+mark{background:var(--mark);color:var(--markink);border-radius:2px}
+.empty{color:var(--dim)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="box">
+    <input id="q" type="text" autofocus autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Текст вопроса" placeholder="Начните вводить вопрос">
+    <button id="clear" type="button" aria-label="Очистить" hidden>&times;</button>
+  </div>
+  <div id="status" role="status"></div>
+</div></header>
+<main class="wrap">
+  <p id="intro" class="empty">Достаточно нескольких слов в любом порядке, или вставьте вопрос целиком.<br>Стрелки ↑ ↓ переключают подсказки, Esc очищает поле.</p>
+  <section id="best" hidden></section>
+  <section id="more" hidden><h2>Подходящие вопросы</h2><div id="list"></div></section>
+</main>
+<noscript><p class="wrap">Для поиска нужен JavaScript. Откройте файл в Chrome, Edge или Firefox.</p></noscript>
+<script>
+var DATA = /*DATA*/[];
+</script>
+<script>
+(function () {
+  'use strict';
+  var LIMIT = 12;
+  function $(id) { return document.getElementById(id); }
+  function norm(s) {
+    return s.toLowerCase().replace(/ё/g, 'е').replace(/[‘’'`]/g, '').replace(/[^a-z0-9а-я]+/g, ' ').replace(/^ | $/g, '');
+  }
+  function words(s) { s = norm(s); return s ? s.split(' ') : []; }
+
+  // Индекс: слово -> { номер вопроса: 1 (в вопросе) или 0.4 (только в ответе) }
+  var index = Object.create(null), docs = [], vocab, cache = Object.create(null);
+  DATA.forEach(function (d, i) {
+    var qw = words(d.question), seen = Object.create(null);
+    function add(w, weight) {
+      if (!index[w]) index[w] = Object.create(null);
+      if (!index[w][i]) index[w][i] = weight;
+      seen[w] = 1;
+    }
+    qw.forEach(function (w) { add(w, 1); });
+    docs.push({ text: ' ' + qw.join(' ') + ' ', words: Object.keys(seen), len: 0 });
+    words(d.answers.join(' ')).forEach(function (w) { add(w, 0.4); });
+  });
+  vocab = Object.keys(index);
+  function idf(n) { return Math.log(1 + DATA.length / n); }
+  docs.forEach(function (d) {
+    d.words.forEach(function (w) { d.len += idf(Object.keys(index[w]).length); });
+  });
+
+  // Число опечаток между a и началом слова b (или всем словом)
+  function typos(a, b, max) {
+    var prev = [], cur, i, j, before = null, low;
+    var n = Math.min(b.length, a.length + max);
+    for (j = 0; j <= n; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i]; low = i;
+      for (j = 1; j <= n; j++) {
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (before && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) cur[j] = Math.min(cur[j], before[j - 2] + 1);
+        if (cur[j] < low) low = cur[j];
+      }
+      if (low > max) return 99;
+      before = prev; prev = cur;
+    }
+    return Math.min.apply(null, prev);
+  }
+
+  // Все вопросы, где встречается слово запроса (точно, по началу, по части, с опечаткой)
+  function lookup(t) {
+    if (cache[t]) return cache[t];
+    var hits = Object.create(null), found = [], any = false, i, w, k;
+    function take(w, k) {
+      any = true; found.push(w);
+      for (var d in index[w]) { var v = index[w][d] * k; if (!(hits[d] >= v)) hits[d] = v; }
+    }
+    for (i = 0; i < vocab.length; i++) {
+      w = vocab[i];
+      if (w === t) take(w, 1);
+      else if (w.indexOf(t) === 0) take(w, 0.85);
+      else if (t.length > 3 && w.indexOf(t) > 0) take(w, 0.55);
+    }
+    if (!any && t.length > 3) {
+      var max = t.length > 7 ? 2 : 1;
+      for (i = 0; i < vocab.length; i++) {
+        w = vocab[i]; k = typos(t, w, max);
+        if (k <= max) take(w, 0.75 - 0.15 * k);
+      }
+    }
+    var n = Object.keys(hits).length;
+    return (cache[t] = { hits: hits, found: found, idf: n ? idf(n) : 4 });
+  }
+
+  function search(raw) {
+    var list = words(raw), uniq = [], seen = Object.create(null), score = Object.create(null), total = 0, found = [];
+    list.forEach(function (w) { if (!seen[w]) { seen[w] = 1; uniq.push(w); } });
+    uniq.forEach(function (t) {
+      var r = lookup(t); total += r.idf; found = found.concat(r.found);
+      for (var d in r.hits) score[d] = (score[d] || 0) + r.hits[d] * r.idf;
+    });
+    var phrase = list.join(' '), out = [];
+    for (var d in score) {
+      var doc = docs[d], cover = score[d] / total, s = cover + 0.3 * Math.min(1, score[d] / doc.len), pairs = 0;
+      for (var i = 1; i < list.length; i++) if (doc.text.indexOf(' ' + list[i - 1] + ' ' + list[i]) >= 0) pairs++;
+      if (list.length > 1) s += 0.3 * pairs / (list.length - 1);
+      var at = doc.text.indexOf(' ' + phrase);
+      if (at >= 0) s += at === 0 ? 0.5 : 0.35;
+      if (doc.text === ' ' + phrase + ' ') s += 1;
+      // Вопрос вставлен вместе с вариантами ответа
+      else if ((' ' + phrase + ' ').indexOf(doc.text) >= 0) { s += 1; cover = 1; }
+      out.push({ i: +d, s: s, cover: cover });
+    }
+    out.sort(function (a, b) { return b.s - a.s || a.i - b.i; });
+    out = out.filter(function (r) { return r.cover >= 0.3 && r.s >= out[0].s * 0.4; });
+    return { items: out.slice(0, LIMIT), found: found, top: out.length ? out[0].cover : 0 };
+  }
+
+  // Забытая русская раскладка: «сниффер» не трогаем, «ашкуцфдд» -> firewall
+  var RU = 'йцукенгшщзхъфывапролджэячсмитьбю', EN = "qwertyuiop[]asdfghjkl;'zxcvbnm,.";
+  function swap(s) {
+    return s.toLowerCase().replace(/[а-я]/g, function (c) { var k = RU.indexOf(c); return k < 0 ? c : EN[k]; });
+  }
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function marked(text, found) {
+    var box = el('div', 'text'), set = Object.create(null);
+    found.forEach(function (w) { set[w] = 1; });
+    text.split(/([^A-Za-z0-9А-Яа-яЁё‘’'`]+)/).forEach(function (p) {
+      box.appendChild(set[norm(p)] ? el('mark', '', p) : document.createTextNode(p));
+    });
+    return box;
+  }
+
+  var input = $('q'), state = { items: [], found: [] }, active = 0;
+
+  function showBest() {
+    var d = DATA[state.items[active].i], best = $('best'), many = d.answers.length > 1;
+    best.textContent = '';
+    var q = marked(d.question, state.found); q.className += ' question'; best.appendChild(q);
+    var a = el('div', 'answer');
+    a.appendChild(el('div', 'label', many ? 'Правильные ответы: ' + d.answers.length : 'Правильный ответ'));
+    if (many) {
+      var ul = el('ul');
+      d.answers.forEach(function (t) { ul.appendChild(el('li', 'text', t)); });
+      a.appendChild(ul);
+    } else a.appendChild(el('div', 'text', d.answers[0]));
+    best.appendChild(a);
+    best.appendChild(el('div', 'meta', '№ ' + d.id + ', источник: ' + d.sources.join(', ')));
+    var b = $('list').children;
+    for (var i = 0; i < b.length; i++) {
+      b[i].className = i === active ? 'item on' : 'item';
+      b[i].setAttribute('aria-pressed', i === active ? 'true' : 'false');
+    }
+  }
+  function choose(i) { active = i; showBest(); window.scrollTo(0, 0); }
+
+  function run() {
+    var raw = input.value, st = $('status'), has = !!norm(raw), used = '';
+    state = has ? search(raw) : { items: [], found: [], top: 0 };
+    if (/[а-яё]/i.test(raw)) {
+      var alt = search(swap(raw));
+      if (alt.items.length && alt.top > state.top) { state = alt; used = swap(raw); }
+    }
+    active = 0;
+    var n = state.items.length, list = $('list');
+    $('clear').hidden = !raw;
+    $('intro').hidden = has;
+    $('best').hidden = !n;
+    $('more').hidden = n < 2;
+    list.textContent = '';
+    st.className = '';
+    if (!has) st.textContent = 'Вопросов в базе: ' + DATA.length;
+    else if (!n) { st.textContent = 'Ничего не нашлось. Попробуйте другие слова из вопроса.'; st.className = 'warn'; }
+    else if (state.top < 0.6) { st.textContent = 'Точного совпадения нет. Сверьте текст вопроса, прежде чем верить ответу.'; st.className = 'warn'; }
+    else st.textContent = used ? 'Исправлена раскладка: ' + used : 'Подходящих вопросов: ' + n + (n === LIMIT ? ' или больше' : '');
+    state.items.forEach(function (r, i) {
+      var d = DATA[r.i], b = el('button', 'item');
+      b.type = 'button';
+      b.appendChild(marked(d.question, state.found));
+      b.appendChild(el('div', 'a text', d.answers.join('; ')));
+      b.onclick = function () { choose(i); };
+      list.appendChild(b);
+    });
+    if (n) showBest();
+    window.scrollTo(0, 0);
+  }
+
+  function clear() { input.value = ''; run(); input.focus(); }
+  input.addEventListener('input', run);
+  $('clear').onclick = clear;
+  document.addEventListener('keydown', function (e) {
+    var n = state.items.length;
+    if (e.key === 'Escape' || e.key === 'Esc') { clear(); return; }
+    if (/^(Arrow)?(Down|Up)$/.test(e.key) && n) {
+      e.preventDefault();
+      choose((active + (/Down/.test(e.key) ? 1 : n - 1)) % n);
+    } else if (e.key && e.key.length === 1 && e.key !== ' ' && !e.ctrlKey && !e.metaKey && !e.altKey) input.focus();
+  });
+  window.FlashExam = { search: search };
+  run();
+  input.focus();
+})();
+</script>
+</body>
+</html>
