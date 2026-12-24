@@ -17,6 +17,8 @@
 {"id": 1, "question": "Текст", "answers": ["Ответ"], "sources": ["Источник"]}
 ```
 
+Необязательные поля: `options` (варианты вида `{"letter": "A", "text": "...", "correct": true}`) и `note` (примечание к ответу).
+
 ## Сторонние компоненты
 
 В `src/vendor` лежат tesseract.js 7.0.0 и tesseract.js-core 7.0.0 (Apache-2.0) и английская модель `@tesseract.js-data/eng` (MIT). Тексты лицензий лежат там же.

@@ -28,6 +28,11 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 .label{font-size:14px;font-weight:400;margin-bottom:4px}
 .answer ul{margin:0;padding-left:22px}
 .answer li+li{margin-top:6px}
+.options,.note{padding:14px 20px;border-bottom:1px solid var(--line);font-size:15px}
+.options .label{color:var(--dim)}
+.options .text{padding:3px 0}
+.options .yes{color:var(--ok);font-weight:600}
+.note{color:var(--warn)}
 .meta{padding:8px 20px;font-size:13px;color:var(--dim)}
 h2{font-size:15px;font-weight:600;margin:24px 0 8px}
 .item{display:block;width:100%;text-align:left;font:inherit;font-size:15px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:8px;cursor:pointer}
@@ -189,6 +194,15 @@ var DATA = /*DATA*/[];
       a.appendChild(ul);
     } else a.appendChild(el('div', 'text', d.answers[0]));
     best.appendChild(a);
+    if (d.note) best.appendChild(el('div', 'note text', d.note));
+    if (d.options) {
+      var o = el('div', 'options');
+      o.appendChild(el('div', 'label', 'Варианты из пробного теста'));
+      d.options.forEach(function (v) {
+        o.appendChild(el('div', v.correct ? 'text yes' : 'text', v.letter + '. ' + v.text + (v.correct ? ' ✓' : '')));
+      });
+      best.appendChild(o);
+    }
     best.appendChild(el('div', 'meta', '№ ' + d.id + ', источник: ' + d.sources.join(', ')));
     var b = $('list').children;
     for (var i = 0; i < b.length; i++) {

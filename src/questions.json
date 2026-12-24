@@ -7,7 +7,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Packet injection",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "SQL injection",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "DoS",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Man-in-the-middle",
+        "correct": false
+      }
     ]
   },
   {
@@ -68,7 +91,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is a one-way function and not reversible.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "It can take only a fixed-length message.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It has a variable-length output.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Two different files can be created that have the same output.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "It is not commonly used in security.",
+        "correct": false
+      }
     ]
   },
   {
@@ -123,7 +174,35 @@
       "ISDP 581",
       "Questions26_1",
       "Word 778",
-      "ISDP 300"
+      "ISDP 300",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "A weakness that makes a target susceptible to an attack.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "A computer that contains sensitive information.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "A method of attack to exploit a target.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "A known target or victim machine.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "A potential threat that a hacker creates.",
+        "correct": false
+      }
     ]
   },
   {
@@ -134,7 +213,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Cross-site scripting",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "XML injection",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "SQL injection",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Buffer overflow",
+        "correct": false
+      }
     ]
   },
   {
@@ -155,7 +257,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "An administrator can assign an interface to multiple security zones.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "An administrator can assign interfaces to zones, regardless of whether the zone has been configured.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "By default, traffic is allowed to flow among interfaces that are members of the same zone.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "By default, traffic is allowed to flow between a zone member interface and any interface that is not a zone member.",
+        "correct": false
+      }
     ]
   },
   {
@@ -176,7 +301,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "XML injection",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Cross-site scripting",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "SQL injection",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Buffer overflow",
+        "correct": false
+      }
     ]
   },
   {
@@ -197,7 +345,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "ICMP echo request",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "ICMP unreachable",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "ICMP mask reply",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "ICMP redirects",
+        "correct": true
+      }
     ]
   },
   {
@@ -220,7 +391,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Denial of service",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Port redirection",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Reconnaissance",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Trust exploitation",
+        "correct": false
+      }
     ]
   },
   {
@@ -242,7 +436,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "File Explorer",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Gnome",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Kali",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "KDE",
+        "correct": true
+      },
+      {
+        "letter": "E",
+        "text": "PenTesting",
+        "correct": false
+      }
     ]
   },
   {
@@ -374,7 +596,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Provides statistical analysis on packets flowing through a Cisco router or multilayer switch.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Provides a message format for communication between network device managers and agents.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Captures packets entering and exiting the network interface card.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Synchronizes the time across all devices on the network.",
+        "correct": false
+      }
     ]
   },
   {
@@ -436,7 +681,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is easier to use than other operating systems.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "It is more secure than other server operating systems.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "More network applications are created for this environment.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "The administrator has more control over the operating system.",
+        "correct": true
+      }
     ]
   },
   {
@@ -469,7 +737,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Deploy well-designed firewall appliances.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Educate employees regarding policies.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Add more security guards.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Do not provide password resets in a chat window.",
+        "correct": true
+      },
+      {
+        "letter": "E",
+        "text": "Enable a policy that states that the IT department should supply information over the phone only to managers.",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Resist the urge to click on enticing web links.",
+        "correct": true
+      }
     ]
   },
   {
@@ -532,7 +833,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "NTFS allows faster access to external peripherals such as a USB drive.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "NTFS supports larger files.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "NTFS provides more security features.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "NTFS allows faster formatting of drives.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "NTFS is easier to configure.",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "NTFS allows the automatic detection of bad sectors.",
+        "correct": false
+      }
     ]
   },
   {
@@ -573,7 +907,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "The iFrame allows the browser to load a web page from another source.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "The attacker embeds malicious content in business appropriate files.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "The attacker redirects traffic to an incorrect DNS server.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "The iFrame allows multiple DNS subdomains to be used.",
+        "correct": false
+      }
     ]
   },
   {
@@ -584,7 +941,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Frame the risk.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Assess the risk.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Monitor the risk.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Respond to the risk.",
+        "correct": false
+      }
     ]
   },
   {
@@ -607,7 +987,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Administrators can approve or deny patches.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Patches can be written quickly.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Updates can be forced on systems immediately.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Patches can be chosen by the user.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Computers require a connection to the Internet to receive patches.",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Updates cannot be circumvented.",
+        "correct": true
+      }
     ]
   },
   {
@@ -618,7 +1031,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "ARP cache poisoning",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "DHCP spoofing",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "DNS tunneling",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "TCP SYN flood",
+        "correct": false
+      }
     ]
   },
   {
@@ -639,7 +1075,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "temp files",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "log files",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "memory registers",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "web browser cache",
+        "correct": false
+      }
     ]
   },
   {
@@ -662,7 +1121,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "System backups",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Equipment maintenance",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "System resiliency",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Integrity checking",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Up-to-date operating systems",
+        "correct": true
+      },
+      {
+        "letter": "F",
+        "text": "Fire extinguishers",
+        "correct": false
+      }
     ]
   },
   {
@@ -673,7 +1165,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "An HIDS blocks intrusions, whereas a firewall filters them.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "A firewall allows and denies traffic based on rules and an HIDS monitors network traffic.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "An HIDS monitors operating systems on host computers and processes file system activity. Firewalls allow or deny traffic between the computer and other systems.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "A firewall performs packet filtering and therefore is limited in effectiveness, whereas an HIDS blocks intrusions.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "An HIDS works like an IPS, whereas a firewall just monitors traffic.",
+        "correct": false
+      }
     ]
   },
   {
@@ -725,7 +1245,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uses static packet filtering techniques.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Uses connection information maintained in a state table.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Analyzes traffic at Layers 3, 4, and 5 of the OSI model.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Uses complex ACLs which can be difficult to configure.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Prevents Layer 7 attacks.",
+        "correct": false
+      }
     ]
   },
   {
@@ -841,7 +1389,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Drop",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Inspect",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Pass",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Reroute",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Queue",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Shape",
+        "correct": false
+      }
     ]
   },
   {
@@ -968,7 +1549,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "WPA2",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "WPA",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Open Authentication",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "WPA3",
+        "correct": false
+      }
     ]
   },
   {
@@ -980,7 +1584,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Asset value",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Exposure factor",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Single loss expectancy",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Annual rate of occurrence",
+        "correct": true
+      },
+      {
+        "letter": "E",
+        "text": "Frequency factor",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Quantitative loss value",
+        "correct": false
+      }
     ]
   },
   {
@@ -1001,7 +1638,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "unaltered disk image",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Tor",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "log collection",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "rootkit",
+        "correct": false
+      }
     ]
   },
   {
@@ -1012,7 +1672,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Obtain an automated tool to deliver the malware payload.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Open a two-way communications channel to the CnC infrastructure.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Add services and autorun keys.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Collect and exfiltrate data.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1064,7 +1747,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "The IOS Classic Firewall and ZPF cannot be combined on a single interface.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "ZPF must be enabled in the router configuration before enabling an IOS Classic Firewall.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "IOS Classic Firewalls must be enabled in the router configuration before enabling ZPF.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "IOS Classic Firewalls and ZPF models can be enabled on a router concurrently.",
+        "correct": true
+      },
+      {
+        "letter": "E",
+        "text": "Both IOS Classic Firewall and ZPF models require ACLs to define traffic filtering policies.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1095,7 +1806,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is an open source Linux security distribution containing many penetration tools.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "It can be used to intercept and log network traffic.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It can be used to test weaknesses by using only malicious software.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "It is a network scanning tool that prioritizes security risks.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1136,7 +1870,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "False negative",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "False positive",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "True positive",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "True negative",
+        "correct": false
+      }
     ]
   },
   {
@@ -1167,7 +1924,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tripwire",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Nessus",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "L0phtcrack",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Metasploit",
+        "correct": false
+      }
     ]
   },
   {
@@ -1210,7 +1990,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Verify",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Assess",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Discover",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Prioritize assets",
+        "correct": false
+      }
     ]
   },
   {
@@ -1221,7 +2024,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Risk sharing",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Risk retention",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Risk reduction",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Risk avoidance",
+        "correct": false
+      }
     ]
   },
   {
@@ -1244,7 +2070,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sending an ARP request broadcast",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Sending a multicast frame",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Transmitting a probe request",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Initiating a three-way handshake",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Receiving a broadcast beacon frame",
+        "correct": true
+      }
     ]
   },
   {
@@ -1265,7 +2119,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Stateless firewall",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Stateful firewall",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Proxy firewall",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Application gateway firewall",
+        "correct": false
+      }
     ]
   },
   {
@@ -1287,7 +2164,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "HIPS has difficulty constructing an accurate network picture or coordinating events that occur across the entire network.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "HIPS installations are vulnerable to fragmentation attacks or variable TTL attacks.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "With HIPS, the network administrator must verify support for all the different operating systems used in the network.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "If the network traffic stream is encrypted, HIPS is unable to access unencrypted forms of the traffic.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "With HIPS, the success or failure of an attack cannot be readily determined.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1338,7 +2243,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is a hoax.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "It is an impersonation attack.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It is a piggy-back attack.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "It is a DDoS attack.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1349,7 +2277,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "to send user data stored on the target to the threat actor",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "to launch a buffer overflow attack",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "to steal network bandwidth from the network where the target is located",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "to allow the threat actor to issue commands to the software that is installed on the target",
+        "correct": true
+      }
     ]
   },
   {
@@ -1370,7 +2321,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Protect and Defend",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Oversight and Development",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Securely Provision",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Analyze",
+        "correct": true
+      }
     ]
   },
   {
@@ -1391,7 +2365,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Each layer has to be penetrated before the threat actor can reach the target data or system.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Threat actors no longer have to peel away each layer before reaching the target data or system.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Threat actors can no longer penetrate any layers safeguarding the data or system.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Threat actors can easily compromise all layers safeguarding the data or systems.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1434,7 +2431,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Spoofing",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Man-in-the-middle",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "SYN flooding",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "DNS poisoning",
+        "correct": false
+      }
     ]
   },
   {
@@ -1445,7 +2465,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "weaponization",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "exploitation",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "action on objectives",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "installation",
+        "correct": false
+      }
     ]
   },
   {
@@ -1506,7 +2549,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "RAID 0",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "RAID 1",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "RAID 5",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "RAID 1+0",
+        "correct": false
+      }
     ]
   },
   {
@@ -1527,7 +2593,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Rainbow tables",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Cryptographic",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Dictionary",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Brute force",
+        "correct": true
+      },
+      {
+        "letter": "E",
+        "text": "Cloud",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Birthday",
+        "correct": false
+      }
     ]
   },
   {
@@ -1538,7 +2637,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "A gate",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Exit sensors",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Security traps",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Biometrics access",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Continuous video surveillance",
+        "correct": true
+      }
     ]
   },
   {
@@ -1603,7 +2730,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Encryption for all communication.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Hidden passwords during transmission.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Single process for authentication and authorization.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Separate processes for authentication and authorization.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Encryption for only the data.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1647,7 +2802,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "To a global service policy",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "To an interface",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "To a zone",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "To a zone pair",
+        "correct": true
+      }
     ]
   },
   {
@@ -1668,7 +2846,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Acceptance",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Transfer",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Avoidance",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Reduction",
+        "correct": false
+      }
     ]
   },
   {
@@ -1699,7 +2900,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Self zone",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "System zone",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Local zone",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Inside zone",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Outside zone",
+        "correct": false
+      }
     ]
   },
   {
@@ -1710,7 +2939,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Configuration management",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Asset management",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Vulnerability management",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Risk management",
+        "correct": false
+      }
     ]
   },
   {
@@ -1731,7 +2983,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "A local routing table.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "A network connection and usage report.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "A list of all established active TCP connections.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "A historical list of successful pings that have been sent.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1804,7 +3079,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Implement disciplinary action.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Disable CD and USB access.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Use content filtering.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Change to thin clients.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Monitor all activity by the users.",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Provide security awareness training.",
+        "correct": true
+      }
     ]
   },
   {
@@ -1825,7 +3133,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Asset management",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Risk management",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Vulnerability management",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Patch management",
+        "correct": false
+      }
     ]
   },
   {
@@ -1836,7 +3167,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "obtaining the most volatile evidence",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "evaluating the server alert data",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "reporting the incident to the proper authorities",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "determining who is responsible for the attack",
+        "correct": true
+      }
     ]
   },
   {
@@ -1857,7 +3211,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "The AP periodically sends beacon frames containing the SSID.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "The beaconing feature on the AP is disabled.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "The client begins the discovery process by sending a probe request.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "The client must know the name of the SSID to begin the discovery process.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1878,7 +3255,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "To donate processor cycles to distributed computational tasks in a processor-sharing P2P network.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "To allow users to browse the Internet anonymously.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "To securely connect to a remote network over an unsecure link such as an Internet connection.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "To inspect incoming traffic and look for any traffic that violates a rule or matches the signature of a known exploit.",
+        "correct": false
+      }
     ]
   },
   {
@@ -1932,7 +3332,40 @@
     "sources": [
       "ISDP 581",
       "Questions26_1",
-      "Word 778"
+      "Word 778",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Availability",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Authentication",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Authorization",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Repudiation",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Accounting",
+        "correct": true
+      },
+      {
+        "letter": "F",
+        "text": "Access",
+        "correct": false
+      }
     ]
   },
   {
@@ -1973,7 +3406,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It provides a user interface that allows users to request a specific task.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "The kernel links the hardware drivers with the underlying electronics of a computer.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It is an application that allows the initial configuration of a Cisco device.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "The kernel provisions hardware resources to meet software requirements.",
+        "correct": true
+      }
     ]
   },
   {
@@ -2014,7 +3470,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "PowerShell script",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "PowerShell cmdlet",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "PowerShell function",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "PowerShell documentation",
+        "correct": false
+      }
     ]
   },
   {
@@ -2125,7 +3604,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "SOX",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "ECPA",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "GLBA",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "PCI DSS",
+        "correct": true
+      }
     ]
   },
   {
@@ -2136,7 +3638,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "To increase the performance of the CPU.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "To view the processes that are running and end a process if needed.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "To view the services that are currently running on the PC.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "To check the CPU usage of the PC.",
+        "correct": true
+      }
     ]
   },
   {
@@ -2158,7 +3683,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Company",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Data",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Employee",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Security",
+        "correct": false
+      }
     ]
   },
   {
@@ -2179,7 +3727,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Authenticity of digitally signed data",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Integrity of digitally signed data",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Nonrepudiation of the transaction",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Confidentiality of the public key",
+        "correct": false
+      }
     ]
   },
   {
@@ -2190,7 +3761,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "So that the organization can focus resources where they are most needed.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "So that the organization knows the top areas where network security holes exist.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "So that management can determine the number of network devices needed to inspect, analyze, and protect the corporate resources.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "So that management has documentation about the number of security attacks that have occurred within a particular time period.",
+        "correct": false
+      }
     ]
   },
   {
@@ -2201,7 +3795,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Shadow IT",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Fog computing",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Edge computing",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Microsegmentation",
+        "correct": true
+      }
     ]
   },
   {
@@ -2212,7 +3829,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "grpol.msc",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "secpol.msc",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Account policy",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Password policy",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "System administration",
+        "correct": false
+      }
     ]
   },
   {
@@ -2235,7 +3880,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "A user passphrase",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "A key that matches the key on the AP",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "A username and password configured on the AP",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "The company username and password through Active Directory service",
+        "correct": false
+      }
     ]
   },
   {
@@ -2256,7 +3924,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "User-related threats",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Cloud-related threats",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Physical threats",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Device-related threats",
+        "correct": false
+      }
     ]
   },
   {
@@ -2337,7 +4028,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Real-time reporting and analysis of security events",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Detection of open TCP and UDP ports",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Assessment of system security configurations",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "A map of network systems and services",
+        "correct": false
+      }
     ]
   },
   {
@@ -2359,7 +4073,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Rogue access point",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Password policy",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "User error",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "User laptop",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Weak password",
+        "correct": false
+      }
     ]
   },
   {
@@ -2370,7 +4112,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "The potential damage to the organization that is caused by the threat.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "The actions that are taken to protect assets by mitigating a threat or reducing risk.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "The likelihood that a particular threat will exploit a vulnerability of an asset and result in an undesirable consequence.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "A weakness in a system or its design that could be exploited by a threat.",
+        "correct": true
+      }
     ]
   },
   {
@@ -2413,7 +4178,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Total throughput",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Session duration",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Routing protocol convergence",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Bandwidth of the Internet connection",
+        "correct": false
+      }
     ]
   },
   {
@@ -2466,7 +4254,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Use wireless MAC address filtering.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Decrease the wireless antenna gain level.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Keep the device OS and software updated.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Only turn on Wi-Fi when using the wireless network.",
+        "correct": true
+      },
+      {
+        "letter": "E",
+        "text": "Only allow devices that have been approved by the corporate IT team.",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Use paint that reflects wireless signals and glass that prevents the signals from going outside the building.",
+        "correct": false
+      }
     ]
   },
   {
@@ -2527,7 +4348,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Task Manager",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Group Policy Editor",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Computer Management",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Local Users and Groups",
+        "correct": false
+      }
     ]
   },
   {
@@ -2558,7 +4402,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "ICMP packet",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Broadcast packet",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Multicast packet",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Router-generated packet",
+        "correct": true
+      }
     ]
   },
   {
@@ -2569,7 +4436,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Encryption",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "End user license agreement (EULA)",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Passwords",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Shredding",
+        "correct": false
+      }
     ]
   },
   {
@@ -2590,7 +4480,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is the timestamp that is applied to logged security events and alarms.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "It is the authorization that is required to implement a security policy.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It is a set of rules used to detect typical intrusive activity.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "It is a security script that is used to detect unknown threats.",
+        "correct": false
+      }
     ]
   },
   {
@@ -2673,7 +4586,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Discretionary",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Mandatory",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Nondiscretionary",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Attribute-based",
+        "correct": false
+      }
     ]
   },
   {
@@ -2684,7 +4620,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "An internal threat",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Unencrypted devices",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Improper access control",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Hard copy",
+        "correct": false
+      }
     ]
   },
   {
@@ -2725,7 +4684,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Implement intrusion detection systems.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Implement a firewall.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Implement a VLAN.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Implement RAID.",
+        "correct": false
+      }
     ]
   },
   {
@@ -2746,7 +4728,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Manually add the new deny statement with a sequence number of 5.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Manually add the new deny statement with a sequence number of 15.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Create a second access list denying the host and apply it to the same interface.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Add a deny any any statement to access-list 1.",
+        "correct": false
+      }
     ]
   },
   {
@@ -2757,7 +4762,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mandatory access control",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Nondiscretionary access control",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Discretionary access control",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Attribute-based access control",
+        "correct": false
+      }
     ]
   },
   {
@@ -2788,7 +4816,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Confidentiality",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Integrity",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Availability",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Nonrepudiation",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Accounting",
+        "correct": false
+      }
     ]
   },
   {
@@ -2801,7 +4857,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sets rules for expected behavior.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Defines legal consequences of violations.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Gives security staff the backing of management.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Vagueness.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Useful for management.",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Is not legally binding.",
+        "correct": false
+      }
     ]
   },
   {
@@ -2812,7 +4901,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "ACEs to prevent HTTP traffic",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "ACEs to prevent ICMP traffic",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "ACEs to prevent SNMP traffic",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "ACEs to prevent broadcast address traffic",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "ACEs to prevent traffic from private address spaces",
+        "correct": true
+      }
     ]
   },
   {
@@ -2825,7 +4942,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Stored data",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Purged data",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Data in-transit",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Data encrypted",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Data decrypted",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "Data in-process",
+        "correct": true
+      }
     ]
   },
   {
@@ -2846,7 +4996,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Risk reduction",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Risk retention",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Risk avoidance",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Risk sharing",
+        "correct": false
+      }
     ]
   },
   {
@@ -2859,7 +5032,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Fragment offset",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Flag",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Identification",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Version",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Protocol",
+        "correct": false
+      },
+      {
+        "letter": "F",
+        "text": "TTL",
+        "correct": false
+      }
     ]
   },
   {
@@ -2891,7 +5097,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "WEP and TKIP",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "WPA2 and AES",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "EAP and AES",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "WPA and PSK",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "WEP and RC4",
+        "correct": false
+      }
     ]
   },
   {
@@ -2912,7 +5146,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Identification",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Authorization",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Authentication",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Access",
+        "correct": false
+      }
     ]
   },
   {
@@ -2933,7 +5190,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Header checksum",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Version",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Destination IPv4 address",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Protocol",
+        "correct": false
+      }
     ]
   },
   {
@@ -2954,7 +5234,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Implement access lists on the border router.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Implement encryption for sensitive traffic.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Implement a firewall at the edge of the network.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Implement restrictions on the use of ICMP echo-reply messages.",
+        "correct": false
+      }
     ]
   },
   {
@@ -2965,7 +5268,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Establishing personal firewalls on each computer.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Encrypting all sensitive data that is stored on the servers.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Requiring employees to use a card key when entering a secure area.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Ensuring that all operating system and antivirus software is up to date.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3016,7 +5342,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "VPNs use dedicated physical connections to transfer data between remote users.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "VPNs use logical connections to create public networks through the Internet.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "VPNs use open source virtualization software to create the tunnel through the Internet.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "VPNs use virtual connections to create a private network through a public network.",
+        "correct": true
+      }
     ]
   },
   {
@@ -3048,7 +5397,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "802.1X authentication",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "FTP transfers",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "HTTPS web service",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Local NTP server",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "File and directory access permission",
+        "correct": false
+      }
     ]
   },
   {
@@ -3101,7 +5478,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is a firewall appliance.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "It is a network-based IDS/IPS.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It is a sandbox product for analyzing malware behaviors.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "It is a host-based intrusion detection system (HIDS) solution to fight against malware.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3142,7 +5542,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Compiler",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Package manager",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Penetration testing",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Rootkit",
+        "correct": true
+      }
     ]
   },
   {
@@ -3163,7 +5586,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "404",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "80",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "443",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "110",
+        "correct": false
+      }
     ]
   },
   {
@@ -3216,7 +5662,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "The resulting action is determined by the destination IP address.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "The resulting action is determined by the destination IP address and port number.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "The source IP address is checked and, if a match is not found, traffic is routed out interface serial 0/0/1.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "The traffic is dropped.",
+        "correct": true
+      }
     ]
   },
   {
@@ -3257,7 +5726,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Provisioning",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Developing",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Testing",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Staging",
+        "correct": true
+      }
     ]
   },
   {
@@ -3298,7 +5790,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "access-list 10 permit 192.168.16.0 0.0.3.255",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "access-list 10 permit 192.168.16.0 0.0.0.255",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "access-list 10 permit 192.168.16.0 0.0.15.255",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "access-list 10 permit 192.168.0.0 0.0.15.255",
+        "correct": false
+      }
     ]
   },
   {
@@ -3319,7 +5834,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Read, write, execute.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Read only.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Read, write.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Write only.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3391,7 +5929,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Deploy a Cisco ASA.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Deploy a Cisco SSL Appliance.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Use a Syslog server to capture network traffic.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Require remote access connections through IPsec VPN.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3422,7 +5983,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "SNMP",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "SPAN",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Wireshark",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "SIEM",
+        "correct": false
+      }
     ]
   },
   {
@@ -3433,8 +6017,32 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
-    ]
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "$",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "|",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "#",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "%",
+        "correct": false
+      }
+    ],
+    "note": "Спорный ключ. В базе указан | (передача вывода в следующую команду). Для последовательного выполнения обычно используют точку с запятой, которой среди вариантов нет."
   },
   {
     "id": 327,
@@ -3474,7 +6082,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Someone is given rights because she or he has received a promotion.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Vulnerabilities in systems are exploited to grant higher levels of privilege than someone or some process should have.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "A security problem occurs when high-ranking corporate officials demand rights to systems or files that they should not have.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Everyone is given full rights by default to everything, and rights are taken away only when someone abuses privileges.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3516,7 +6147,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is a DNS daemon in Linux.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "It is a DHCP application in Windows.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It is a rule-based firewall application in Linux.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "It is a file used by a DHCP server to store current active IP addresses.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3537,7 +6191,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "To require users to prove who they are.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "To determine which resources a user can access.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "To keep track of the actions of a user.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "To provide challenge and response questions.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3578,7 +6255,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "The traffic is selectively permitted and inspected.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "The traffic is usually permitted with little or no restrictions.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "The traffic is usually blocked.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "The traffic is selectively denied based on service requirements.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3682,7 +6382,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guard dogs",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Policies and procedures",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Background checks",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Intrusion detection system (IDS)",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Hiring practices",
+        "correct": true
+      },
+      {
+        "letter": "F",
+        "text": "Encryption",
+        "correct": false
+      }
     ]
   },
   {
@@ -3733,7 +6466,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "PKI certificates",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Symmetric keys",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Hashing algorithms",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Digital signatures",
+        "correct": false
+      }
     ]
   },
   {
@@ -3784,7 +6540,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It serves to preserve an audit trail of all new purchases.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "It identifies the ever-increasing attack surface to threats.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "It prevents theft of older assets that are decommissioned.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "It allows for a build of a comprehensive AUP.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3795,7 +6574,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "They can separate user traffic.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "They prevent Layer 2 loops.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "They eliminate network collisions.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "They allow switches to forward Layer 3 packets without a router.",
+        "correct": false
+      }
     ]
   },
   {
@@ -3837,7 +6639,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Edge router",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Firewall",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Switch",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Internal router",
+        "correct": false
+      }
     ]
   },
   {
@@ -3849,7 +6674,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Complex inputs will produce complex hashes.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Hash functions can be duplicated for authentication purposes.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "The output is a fixed length.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "The input for a particular hash algorithm has to have a fixed size.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "The hash function is one way and irreversible.",
+        "correct": true
+      }
     ]
   },
   {
@@ -3891,7 +6744,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "FTPS",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "HTTP",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "HTTPS",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "WPA2",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "SSH",
+        "correct": false
+      }
     ]
   },
   {
@@ -3923,7 +6804,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Poor log information",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Weak user authentication",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Cannot filter unnecessary traffic",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Not as effective with UDP- or ICMP-based traffic",
+        "correct": true
+      }
     ]
   },
   {
@@ -3954,7 +6858,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "MD5",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "ECC",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "RSA",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "AES",
+        "correct": true
+      }
     ]
   },
   {
@@ -3965,7 +6892,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "VMs are spread over too large of a geographic area.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "The demand for VMs is greater than the ability to create VMs.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "A process breaks out of the VM and interacts with the host operating system.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "There are more VMs than can be effectively managed.",
+        "correct": true
+      }
     ]
   },
   {
@@ -3996,7 +6946,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Application Security",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Infrastructure Security",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Data Security and Encryption",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Management Plane and Business Continuity",
+        "correct": false
+      }
     ]
   },
   {
@@ -4099,7 +7072,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "True positive",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "True negative",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "False positive",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "False negative",
+        "correct": false
+      }
     ]
   },
   {
@@ -4110,7 +7106,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Packet analyzer",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Pentest",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Malware",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Vulnerability scanner",
+        "correct": true
+      }
     ]
   },
   {
@@ -4173,7 +7192,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "The ZPF is not dependent on ACLs.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "With ZPF, the router will allow packets unless they are explicitly blocked.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "ZPF policies are easy to read and troubleshoot.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Multiple inspection actions are used with ZPF.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "ZPF allows interfaces to be placed into zones for IP inspection.",
+        "correct": false
+      }
     ]
   },
   {
@@ -4184,7 +7231,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Phishing",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Reconnaissance",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Denial of service",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Social engineering",
+        "correct": false
+      }
     ]
   },
   {
@@ -4225,7 +7295,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Any traffic is allowed to reach the 192.168.254.0 255.255.254.0 network.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Any IP traffic is allowed to reach the 192.168.254.0 255.255.254.0 network as long as it is in response to an originated request.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "192.168.254.0/23 traffic is allowed to reach any network.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Any TCP traffic is allowed to reach the 192.168.254.0 255.255.254.0 network if it is in response to an originated request.",
+        "correct": true
+      }
     ]
   },
   {
@@ -4276,7 +7369,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "ASA",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "AVC",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "ESA",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "WSA",
+        "correct": true
+      }
     ]
   },
   {
@@ -4318,7 +7434,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bitcoin",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "BitTorrent",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Darknet",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Snort",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Wireshark",
+        "correct": false
+      }
     ]
   },
   {
@@ -4369,7 +7513,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Traffic originating from the public network is usually forwarded without inspection when traveling to the DMZ network.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Traffic originating from the public network is inspected and selectively permitted when traveling to the DMZ network.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Traffic originating from the public network is usually permitted with little or no restriction when traveling to the DMZ network.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Traffic originating from the public network is usually blocked when traveling to the DMZ network.",
+        "correct": false
+      }
     ]
   },
   {
@@ -4442,7 +7609,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "FIRPA",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "PCI",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "SOX",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "GLBA",
+        "correct": true
+      }
     ]
   },
   {
@@ -4453,7 +7643,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Create zones.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Define traffic classes.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Define firewall policies.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Assign policy maps to zone pairs.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Assign router interfaces to zones.",
+        "correct": false
+      }
     ]
   },
   {
@@ -4474,7 +7692,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "a list of all of the stakeholders that were exploited by an attacker",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "the disciplinary measures an organization may perform if an incident is caused by an employee",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "the documentation surrounding the preservation of evidence related to an incident",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "a plan ensuring that each party involved in an incident response understands how to collect evidence",
+        "correct": false
+      }
     ]
   },
   {
@@ -4497,7 +7738,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Threat containment",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Security device management",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Full packet capture",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Intrusion detection",
+        "correct": true
+      },
+      {
+        "letter": "E",
+        "text": "Alert analysis",
+        "correct": true
+      },
+      {
+        "letter": "F",
+        "text": "Business continuity planning",
+        "correct": false
+      }
     ]
   },
   {
@@ -4549,7 +7823,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "When each event is the inevitable result of antecedent causes.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "When random variables create difficulty in knowing with certainty the outcome of any given event.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "When analyzing applications designed to circumvent firewalls.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "When applications that conform to application/networking standards are analyzed.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "When analyzing events with the assumption that they follow predefined steps.",
+        "correct": false
+      }
     ]
   },
   {
@@ -4711,7 +8013,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "NetFlow provides transaction data, whereas Wireshark provides session data.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "NetFlow data is analyzed by tcpdump, whereas Wireshark data is analyzed by nfdump.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "NetFlow collects metadata from a network flow, whereas Wireshark captures full data packets.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "NetFlow data shows network flow contents, whereas Wireshark data shows network flow statistics.",
+        "correct": false
+      }
     ]
   },
   {
@@ -4743,7 +8068,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Scope",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Attack complexity",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "User interaction",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Privileges required",
+        "correct": false
+      }
     ]
   },
   {
@@ -4754,7 +8102,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Delete the file because it is probably malware.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Move it to Program Files (x86) because it is a 32-bit application.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Open Task Manager, right-click the lsass process, and choose End Task.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Uninstall the lsass application because it is a legacy application and is no longer required by Windows.",
+        "correct": false
+      }
     ]
   },
   {
@@ -4927,7 +8298,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Obtain an automated tool to deliver the malware payload.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Harvest email addresses of user accounts.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Install a web shell on the target web server for persistent access.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Open a two-way communication channel to the CnC infrastructure.",
+        "correct": false
+      }
     ]
   },
   {
@@ -5059,7 +8453,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "analysis",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "reporting",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "collection",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "examination",
+        "correct": false
+      }
     ]
   },
   {
@@ -5080,7 +8497,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "A retrospective analysis can help in tracking the behavior of the malware from the identification point forward.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "It can identify how the malware originally entered the network.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It can determine which network host was first affected.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "It can calculate the probability of a future incident.",
+        "correct": false
+      }
     ]
   },
   {
@@ -5124,7 +8564,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Alert",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Session",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Statistical",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Transaction",
+        "correct": false
+      }
     ]
   },
   {
@@ -5156,7 +8619,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "priority and severity ratings of incidents",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "incident handling based on the mission of the organization",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "metrics for measuring the incident response capability and effectiveness",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "organizational structure and the definition of roles, responsibilities, and levels of authority",
+        "correct": false
+      }
     ]
   },
   {
@@ -5228,7 +8714,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "By enabling real-time exchange of cyberthreat indicators with the U.S. Federal Government and the private sector.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "By creating response strategies against the new threat.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "By advising the U.S. Federal Government to publish internal response strategies.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "By mitigating the attack with active response defense mechanisms.",
+        "correct": false
+      }
     ]
   },
   {
@@ -5259,7 +8768,25 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Functional test",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Tabletop exercise",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Operational exercise",
+        "correct": true
+      }
     ]
   },
   {
@@ -5373,7 +8900,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Access list monitoring",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Network monitoring",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Log analysis",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Usage-based network billing",
+        "correct": true
+      },
+      {
+        "letter": "E",
+        "text": "QoS configuration",
+        "correct": false
+      }
     ]
   },
   {
@@ -5384,7 +8939,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Annualized loss expectancy",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Annualized rate of occurrence",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Single loss expectancy",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Exposure factor",
+        "correct": true
+      }
     ]
   },
   {
@@ -5397,7 +8975,40 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Attack vector",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Availability",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Confidentiality",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Exploit",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Integrity",
+        "correct": true
+      },
+      {
+        "letter": "F",
+        "text": "Remediation level",
+        "correct": false
+      }
     ]
   },
   {
@@ -5408,7 +9019,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It compares the operations of a host against well-defined security rules.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "It compares the signatures of incoming traffic to a known intrusion database.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It compares the antimalware definitions to a central repository for the latest updates.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "It compares the behaviors of a host to an established baseline to identify potential intrusion.",
+        "correct": false
+      }
     ]
   },
   {
@@ -5429,7 +9063,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Authorization",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Encryption",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "Scalability",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Virtualization",
+        "correct": false
+      }
     ]
   },
   {
@@ -5440,7 +9097,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Use SSL to encapsulate malware.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Create an invisible iFrame on a web page.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Corrupt time information by attacking the NTP infrastructure.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Encapsulate other protocols within DNS to evade security measures.",
+        "correct": false
+      }
     ]
   },
   {
@@ -5451,7 +9131,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "DNS",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "DHCP",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "HTTP",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "ARP",
+        "correct": false
+      }
     ]
   },
   {
@@ -5472,7 +9175,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Direction of traffic flow",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Source and destination address",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Action to be taken",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Text describing the event",
+        "correct": true
+      }
     ]
   },
   {
@@ -5483,7 +9209,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is a dynamic database of real-time vulnerabilities.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "It is a set of specifications for exchanging cyber threat information between organizations.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "It is a signature-less engine utilizing stateful attack analysis to detect zero-day threats.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "It is the specification for an application layer protocol that allows the communication of CTI over HTTPS.",
+        "correct": true
+      }
     ]
   },
   {
@@ -5504,7 +9253,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "After the organization has experienced a breach in order to restore everything to a normal state.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "When the organization cannot use a guard dog, so it is necessary to consider an alternative.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "When the organization needs to look for prohibited activity.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "When the organization needs to repair damage.",
+        "correct": false
+      }
     ]
   },
   {
@@ -5516,7 +9288,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "an IDS alert message being sent",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "a newly-discovered vulnerability in Apache web servers",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "log entries that show a response to a port scan",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "multiple failed logins from an unknown source",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "a host that has been verified as infected with malware",
+        "correct": false
+      }
     ]
   },
   {
@@ -5537,7 +9337,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "corroborating evidence",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "best evidence",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "indirect evidence",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "direct evidence",
+        "correct": false
+      }
     ]
   },
   {
@@ -5558,7 +9381,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "By functioning as a firewall.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "By scanning and logging outgoing traffic.",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "By inspecting incoming traffic for potential exploits.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "By checking the reputation of external web servers.",
+        "correct": false
+      }
     ]
   },
   {
@@ -5579,7 +9425,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "attacker identification",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "scoping",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "detection",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "incident notification",
+        "correct": false
+      }
     ]
   },
   {
@@ -5650,7 +9519,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Integrity checking",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Penetration testing",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Network scanning",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Vulnerability scanning",
+        "correct": false
+      }
     ]
   },
   {
@@ -5661,7 +9553,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "HTTPS traffic encryption",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "ICMP tunneling",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "iFrame injection",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "UDP infiltration",
+        "correct": false
+      }
     ]
   },
   {
@@ -5702,7 +9617,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qualitative analysis",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Protection analysis",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Loss analysis",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Quantitative analysis",
+        "correct": true
+      }
     ]
   },
   {
@@ -5733,7 +9671,25 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Preventive controls",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Detective controls",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Corrective controls",
+        "correct": true
+      }
     ]
   },
   {
@@ -5744,7 +9700,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Penetration testing",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Network scanning",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Integrity checking",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Vulnerability scanning",
+        "correct": false
+      }
     ]
   },
   {
@@ -5755,7 +9734,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Discover, prioritize assets, assess, report, remediate, verify.",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "Detect, analyze, recover, respond.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Identify, protect, detect, respond, recover.",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "Plan, do, act, check.",
+        "correct": false
+      }
     ]
   },
   {
@@ -5786,7 +9788,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "management",
+        "correct": true
+      },
+      {
+        "letter": "B",
+        "text": "IT support",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "the legal department",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "human resources",
+        "correct": false
+      }
     ]
   },
   {
@@ -5817,7 +9842,30 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "management",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "preventive",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "corrective",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "detective",
+        "correct": false
+      }
     ]
   },
   {
@@ -5838,7 +9886,35 @@
     ],
     "sources": [
       "ISDP 581",
-      "Questions26_1"
+      "Questions26_1",
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Distribute the program on a thumb drive.",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "Install the program on individual computers.",
+        "correct": false
+      },
+      {
+        "letter": "C",
+        "text": "Create a hash of the program file that can be used to verify the integrity of the file after it is downloaded.",
+        "correct": true
+      },
+      {
+        "letter": "D",
+        "text": "Turn off antivirus on all the computers.",
+        "correct": false
+      },
+      {
+        "letter": "E",
+        "text": "Encrypt the program and require a password after it is downloaded.",
+        "correct": false
+      }
     ]
   },
   {
@@ -13871,6 +17947,38 @@
     ],
     "sources": [
       "ISDP 300"
+    ]
+  },
+  {
+    "id": 1329,
+    "question": "Which organization defines unique CVE identifiers for publicly known information-security vulnerabilities that make it easier to share data?",
+    "answers": [
+      "MITRE"
+    ],
+    "sources": [
+      "ISDP пробный тест 166"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Cisco Talos",
+        "correct": false
+      },
+      {
+        "letter": "B",
+        "text": "MITRE",
+        "correct": true
+      },
+      {
+        "letter": "C",
+        "text": "FireEye",
+        "correct": false
+      },
+      {
+        "letter": "D",
+        "text": "DHS",
+        "correct": false
+      }
     ]
   }
 ]
